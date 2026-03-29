@@ -1,0 +1,12 @@
+{
+  "name": "p2p-control",
+  "version": "0.1.0",
+  "dependencies": [
+    {
+      "name": "imgui",
+      "features": ["dx11-binding", "win32-binding"]
+    },
+    "libjpeg-turbo",
+    "nlohmann-json"
+  ]
+}
